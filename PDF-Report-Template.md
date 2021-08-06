@@ -14,3 +14,14 @@
 | MOSFET                  |      |      |      |      |      |      | x    | x    |      |
 
 *Vmax in diode is maximum forward voltage drop. Vmin is the reverse voltage
+
+
+
+Simple example for resistor table is:
+
+| Designator | Value | Vmax | Vrms | Imax | Irms | Pmax | Pavg |
+|------------|-------|------|------|------|------|------|------|
+| R1         | 10k   |      |      |      |      |      |      |
+| R2-mos     |       |      |      |      |      |      |      |
+
+
