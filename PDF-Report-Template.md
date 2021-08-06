@@ -1,43 +1,16 @@
 # What to Show in PDF?
 
-## Resistor
-Each line is a single resistor. Each column is as followed:
-* Designator
-* Value
-* Vrms
-* Vmax
-* Irms
-* Imax
-* Pavg
-* Pmax 
+|                         | Pins | Vmax | Vrms | Imax | Irms | Iavg | Pmax | Pavg | Vmin |
+|-------------------------|------|------|------|------|------|------|------|------|------|
+| Resistor                | 2    | x    | x    | x    | x    |      | x    | x    |      |
+| Capacitor               | 2    | x    | x    | x    | x    |      |      |      |      |
+| Inductor (ploss?)       | 2    | x    |      | x    | x    |      |      |      |      |
+| Diode/Zener*            | 2    | x    |      | x    | x    | x    | x    | x    | x    |
+| Transistor (Vce, Vbe)   | 3    | x    | x    |      |      |      |      |      |      |
+| Transistor (Ic, Ib, Ie) |      |      |      | x    | x    |      |      |      |      |
+| Transistor              |      |      |      |      |      |      | x    | x    |      |
+| MOSFET (Vds, Vgs)       | 3    | x    | x    |      |      |      |      |      |      |
+| MOSFET (Id, Ig, Is)     |      |      |      | x    | x    |      |      |      |      |
+| MOSFET                  |      |      |      |      |      |      | x    | x    |      |
 
-## Capacitor
-Each line is a single capacitor. Each column is as followed:
-* Designator
-* Value
-* Vrms
-* Vmax
-* Irms
-* Imax
-
-## Capacitor
-Each line is a single capacitor. Each column is as followed:
-* Designator
-* Value
-* Vrms
-* Vmax
-* Irms
-* Imax
-
-## Diode
-Each line is a single diode. Each column is as followed:
-* Designator
-* Value
-* Vrvs-max (max reverse voltage)
-* Iavg
-* Irms
-* Imax
-* Pavg
-* Pmax
-
-
+*Vmax in diode is maximum forward voltage drop. Vmin is the reverse voltage
