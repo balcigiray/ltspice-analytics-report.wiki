@@ -25,3 +25,13 @@ Simple example for resistor table is:
 | R2-mos     |       |      |      |      |      |      |      |
 
 
+Simple example for MOSFET table is:
+
+| Designator | Value | Vmax | Vrms | Imax | Irms | Pmax | Pavg |
+|------------|-------|:----:|:----:|:----:|:----:|:----:|:----:|
+| M2         | BSS84 |      |      |      |      | 1    | 0.2  |
+| M2-Id      | BSS84 |      |      | 3    | 1.2  |      |      |
+| M2-Ig      | BSS84 |      |      | 1    | 0.05 |      |      |
+| M2-Is      | BSS84 |      |      | 3    | 1.2  |      |      |
+| M2-Vds     | BSS84 | 50   | 30   |      |      |      |      |
+| M2-Vgs     | BSS84 | 15   | 8    |      |      |      |      |
