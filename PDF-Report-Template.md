@@ -19,6 +19,8 @@
 
 Simple example for resistor table is:
 
+
+                      Resistor Table                           
 | Designator | Value | Vmax | Vrms | Imax | Irms | Pmax | Pavg |
 |------------|-------|------|------|------|------|------|------|
 | R1         | 10k   |      |      |      |      |      |      |
@@ -27,6 +29,7 @@ Simple example for resistor table is:
 
 Simple example for MOSFET table is:
 
+                     MOSFET Table
 | Designator | Value | Param | Vmax | Vrms | Imax | Irms | Pmax | Pavg |
 |------------|-------|-------|:----:|:----:|:----:|:----:|:----:|:----:|
 | M2         | BSS84 |       |      |      |      |      | 1    | 0.2  |
